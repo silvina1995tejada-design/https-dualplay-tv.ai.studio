@@ -1,0 +1,6 @@
+{
+  "name": "DualPlay TV",
+  "description": "Centro minimalista para conectar dos mandos DualShock 3 por Bluetooth en una sola TV y jugar localmente con iGames PSP y emulación fluida sin lag.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
